@@ -19,8 +19,8 @@ function modoPromocao(){
     let precoMouse = document.getElementById("precoMouse");
 
     if (promoMouse) {
-        promoMouse.style.border = "1px solid #f5b700";
-        promoMouse.style.boxShadow = "0 0 20px rgba(245, 183, 0, 0.35)";
+        promoMouse.style.border = "1px solid var(--destaque)";
+        promoMouse.style.boxShadow = "0 0 20px var(--destaque-brilho)";
         
         descontoMouse.textContent = "10% OFF";
         descontoMouse.style.backgroundColor = "#ff4d4d";
@@ -33,8 +33,8 @@ function modoPromocao(){
     let precoControle = document.getElementById("precoControle");
 
     if (promoControle) {
-        promoControle.style.border = "1px solid #f5b700";
-        promoControle.style.boxShadow = "0 0 20px rgba(245, 183, 0, 0.35)";
+        promoControle.style.border = "1px solid var(--destaque)";
+        promoControle.style.boxShadow = "0 0 20px var(--destaque-brilho)";
 
         descontoControle.textContent = "35% OFF";
         descontoControle.style.backgroundColor = "#ff4d4d";
@@ -81,7 +81,7 @@ function simularCompra() {
         resultadoC.style.color = "#f5b700"; 
         resultadoC.style.fontWeight = "bold";
         resultadoC.style.backgroundColor = "rgba(245, 183, 0, 0.12)";
-        resultadoC.style.border = "1px solid #f5b700";
+        resultadoC.style.border = "1px solid var(--destaque)";
     }
 }
 
