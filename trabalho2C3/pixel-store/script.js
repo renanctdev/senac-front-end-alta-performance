@@ -4,7 +4,7 @@ function exibirBoasVindas(){
 
     if (nomeUser.trim() !== "") {
         boasVindas.textContent = "Seja muito bem-vindo, " + nomeUser + "!";
-        boasVindas.style.color = "#f5b700";
+        boasVindas.style.color = "var(--destaque)";
         boasVindas.style.textAlign = "center";
         boasVindas.style.marginTop = "12px";
         boasVindas.style.fontWeight = "bold";
@@ -70,18 +70,18 @@ function simularCompra() {
     if (valorTotal >= 500) {
         resultadoC.textContent = `O valor total é R$ ${valorTotal.toFixed(2)}${textoDesconto} - Frete grátis disponível.`;
         
-        resultadoC.style.color = "#00ff73"; 
+        resultadoC.style.color = "var(--destaque-hover)"; 
         resultadoC.style.fontWeight = "bold";
-        resultadoC.style.backgroundColor = "rgba(0, 176, 79, 0.15)"; 
-        resultadoC.style.border = "1px solid #00b04f";
+        resultadoC.style.backgroundColor = "var(--superficie)"; 
+        resultadoC.style.border = "1px solid var(--destaque)";
 
     } else {
         resultadoC.textContent = `O valor total é R$ ${valorTotal.toFixed(2)}${textoDesconto} - Frete calculado separadamente.`;
         
-        resultadoC.style.color = "#f5b700"; 
+        resultadoC.style.color = "var(--texto-claro)"; 
         resultadoC.style.fontWeight = "bold";
-        resultadoC.style.backgroundColor = "rgba(245, 183, 0, 0.12)";
-        resultadoC.style.border = "1px solid var(--destaque)";
+        resultadoC.style.backgroundColor = "var(--superficie)";
+        resultadoC.style.border = "1px solid var(--borda-forte)";
     }
 }
 
@@ -104,18 +104,18 @@ function enviarContato(){
     } 
     else {
         resultadoAtn.textContent = "Obrigado, " + nome + "! Sua mensagem foi registrada.";
-        resultadoAtn.style.color = "#00ff73"; 
-        resultadoAtn.style.border = "1px solid #00b04f";
-        resultadoAtn.style.background = "rgba(0, 176, 79, 0.15)";
+        resultadoAtn.style.color = "var(--destaque-hover)"; 
+        resultadoAtn.style.border = "1px solid var(--destaque)";
+        resultadoAtn.style.background = "var(--superficie)";
     }
 
     if (idade >= 18){
         resultadoAtnIdade.textContent = "Você pode participar das promoções para maiores de 18 anos.";
-        resultadoAtnIdade.style.color = "#f5b700";
+        resultadoAtnIdade.style.color = "var(--destaque)";
     }
     else {
         resultadoAtnIdade.textContent = "As promoções gerais continuam disponíveis para você.";
-        resultadoAtnIdade.style.color = "#8c9099";
+        resultadoAtnIdade.style.color = "var(--texto-suave)";
     }
 }
 
@@ -124,8 +124,8 @@ function destacarAtendimento(){
     let fieldset = document.querySelector(".contato fieldset");
 
     if (fieldset) {
-        fieldset.style.border = "1.5px solid #f5b700";
-        fieldset.style.boxShadow = "0 0 25px rgba(245, 183, 0, 0.35)";
+        fieldset.style.border = "1.5px solid var(--destaque)";
+        fieldset.style.boxShadow = "0 0 25px var(--destaque-brilho)";
         fieldset.style.transition = "all 0.3s ease";
     }
 }
