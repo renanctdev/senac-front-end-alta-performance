@@ -1,5 +1,0 @@
-GitHub:
-https://github.com/RenanGIF/projetoSenac-FrontEndAltaPerformance.git
-
-Infinityfree:
-portifoliorenan.infinityfree.me
