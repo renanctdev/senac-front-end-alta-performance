@@ -8,6 +8,11 @@
     --Branco: #FFFFFF;
 }
 
+body.modoEscuro {
+    --FundoAlternativo: #0D0D0F;
+    --TextoAlternativo: #F5F5F5;
+}
+
 body{
     background-color: var(--FundoAlternativo);
     color: var(--Branco);

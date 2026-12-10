@@ -9,15 +9,15 @@
 <body>
     <header>
         <h1>AutoPrime Seminovos</h1>
-        <h2>Alguma coisa sobre loja de carros seminovos, estou sem criatividade.</h2>
+        <h2>Carros seminovos revisados em Uberlândia.</h2>
     </header>
     <nav>
     <hr>
         <div class="links">
             <a href="index.html">Inicio</a> | 
-            <a href="detalhes.html#comoFunciona">Sla</a> | 
-            <a href="detalhes.html">Sla2</a>
-            <button onclick="trocaDeModo()">Modo Escuro</button>
+            <a href="#carros">Carros</a> | 
+            <a href="#financiamento">Financiamento</a>
+            <button id="botaoModo" onclick="trocaDeModo()">Modo Escuro</button>
         </div>
     <hr>
     </nav>
@@ -25,11 +25,11 @@
         <hero>
             <h2>Seu proximo carro esta aqui!</h2>
             <img src="imagens/heroOnix.avif">
-            <p>A AutoPrime Seminovos oferece tantos carros e mais carros e pa</p>
+            <p>Na AutoPrime você encontra seminovos revisados e já pode simular o financiamento aqui mesmo.</p>
             <button onclick="boasVindas()">Ver condição especial</button>
         </hero>
 
-        <section>
+        <section id="carros">
             <h2>Carros:</h2>
             <h4>Veja os nossos carros:</h4>
             <div class="conteinerCardCarros"></div>
@@ -37,7 +37,7 @@
                 <h3>Onix 2026</h3>
                 <img src="imagens/onix2026.png">
                 <h4>Descrição:</h4>
-                <p id="dsOnix2026">Carro bom pra familia e passeios sla, pode ser usado, tem 4 lugares</p>
+                <p id="dsOnix2026">Carro bom pra família e pra passeio, econômico e confortável.</p>
                 <button id="botaoCarCard" onclick="maisInformacoes()">Ver informações tecnicas</button>
             </div>
         </section>
@@ -51,11 +51,11 @@
                 <input id="telefoneUser">                
                 <p>Carro de interesse:</p>
                 <input id="carroInteresse">
-                <button onclick="respostaInterrese()">Enviar</button>            
+                <button onclick="respostaInterrese()" type="button">Enviar</button>            
             </form>
         </section>
 
-        <section>
+        <section id="financiamento">
             <h2>Simule seu financiamento:</h2>
             <h4>Seu carro dos sonhos esta a um clique de distancia!</h4>
             <form>
@@ -75,8 +75,8 @@
     <footer>
         <hr>
         <h2><b>AutoPrime Seminovos</b></h2>
-        <p><b>Telefone:</b>(34) 99287-0077</p>
-        <p><b>Endereço:</b> X. xxxxxxx, yyyy - X, Uberlândia - MG, xxxxx-xxx</p>
+        <p><b>Telefone:</b> (34) 0000-0000</p>
+        <p><b>Endereço:</b> Uberlândia - MG</p>
         <p><b>&copy; 2026 AutoPrime Seminovos</b></p>
     </footer>
 
